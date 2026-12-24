@@ -1,4 +1,4 @@
-# Oi, eu sou o Nícolas Regauer
+![Nícolas Regauer. Jogos, sistemas e programas para Windows.](capa.svg)
 
 Gosto de jogos, de PC e de fazer programas para Windows. Sou sócio da [Lume](https://lumetecnologia.vercel.app/), onde faço sites e sistemas para empresas pequenas, e começo Engenharia de Software na FIAP em 2027.
 
