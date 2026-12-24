@@ -1,31 +1,29 @@
-<h1 align="center">Oi, eu sou o Regauer 👋</h1>
+# Oi, eu sou o Nícolas Regauer
 
-<p align="center">
-  Gosto de jogos, de PC e de fazer o computador render mais.
-</p>
+Gosto de jogos, de PC e de fazer programas para Windows. Sou sócio da [Lume](https://lumetecnologia.vercel.app/), onde faço sites e sistemas para empresas pequenas, e começo Engenharia de Software na FIAP em 2027.
 
----
+Procuro estágio ou vaga júnior em São Paulo. **[Ver meu currículo](https://nicolas-regauer-curriculo.vercel.app)**
 
-### 🚀 Projeto atual: **Orbis**
+## Projetos
 
-Um otimizador de PC **seguro e reversível**, com duas áreas:
+### [Mandante](https://github.com/Regauer/mandante)
 
-- 🎮 **Jogos**: prepara o PC em 1 clique, reconhece os jogos instalados e sugere a melhor configuração para cada um.
-- 💼 **Trabalho**: limpeza de verdade, Windows e drivers em dia, arquivos repetidos e navegador mais leve.
+Jogo de carreira no futebol para Windows, em TypeScript, React e Tauri. Você cuida do time, dos contratos, do dinheiro e da diretoria, com clubes e jogadores inventados.
 
-Alguns detalhes que deixam ele diferente:
+[![Partida ao vivo no Mandante](https://raw.githubusercontent.com/Regauer/mandante/main/imagens/partida.png)](https://github.com/Regauer/mandante)
 
-- 🔍 **Raio-X**: diz *por que* o PC está lento naquele momento.
-- 🌡️ **Teste de calor**: descobre se o processador perde velocidade por calor ou por limite de energia.
-- 🛡️ Sem login, sem coleta de dados e com backup de tudo o que muda.
+[Assistir a uma partida no navegador](https://nicolas-regauer-curriculo.vercel.app/simulacao) · [Baixar o jogo](https://github.com/Regauer/mandante/releases/latest) · [Código da simulação](https://github.com/Regauer/mandante/tree/main/simulacao)
 
-> Em desenvolvimento: em breve por aqui.
+### [Orbis](https://github.com/Regauer/orbis)
 
----
+Otimizador de PC em PowerShell e WPF. Prepara o computador para jogar ou trabalhar, limpa arquivos, atualiza drivers e explica por que o PC está lento. Mostra o risco antes de cada mudança importante e não coleta dados.
 
-### 🛠️ Ferramentas
+[![Tela de entrada do Orbis](https://raw.githubusercontent.com/Regauer/orbis/main/docs/prints/01-entrada.png)](https://github.com/Regauer/orbis)
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## O que eu uso
+
+TypeScript, React, JavaScript, HTML, CSS, Python, PowerShell, PostgreSQL, Supabase e Tauri.
+
+## Contato
+
+[Currículo](https://nicolas-regauer-curriculo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/n%C3%ADcolas-regauer-de-souza-2b648843b)
